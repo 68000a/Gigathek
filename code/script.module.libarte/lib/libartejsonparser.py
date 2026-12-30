@@ -180,13 +180,13 @@ def getSearch(s):
 nativeVoice = '__NATIVE_VOICE__'
 
 voices = {
-	'VFAUD':lambda: 1 if lang_german else 6,  # Audio Description Francaise
+	'VFAUD':lambda: 1 if lang_german else 5,  # Audio Description Francaise
 	'VOF':  lambda: 2 if lang_german else 7,  # Original Voice Francaise
 	'VF':   lambda: 3 if lang_german else 8,  # Voice Francaise
 	'VE':   lambda: 4,                        # Other Voice
-	'VO':   lambda: 5,                        # Original Voice
-	nativeVoice:  lambda: 5,                  # Internal use
-	'VAAUD':lambda: 6 if lang_german else 1,  # Audio Description Allemande
+	'VAAUD':lambda: 5 if lang_german else 1,  # Audio Description Allemande
+	nativeVoice:  lambda: 6,                  # Internal use
+	'VO':   lambda: 6,                        # Original Voice
 	'VOA':  lambda: 7 if lang_german else 2,  # Original Voice Allemande
 	'VA':   lambda: 8 if lang_german else 3,  # Voice Allemande
 }
